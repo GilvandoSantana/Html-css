@@ -1,0 +1,18 @@
+# Checou?: amostra de 30 DDS. Projeto separado do Meu Prato e do GesCon, com banco próprio.
+name = "checou-dds"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "checou-dds"
+database_id = "ea87ed99-4fdf-4f53-97b2-6f4e0b689731"
+
+[[ratelimits]]
+name = "LIMITE"
+namespace_id = "2601"
+simple = { limit = 10, period = 60 }
